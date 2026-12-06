@@ -10,8 +10,8 @@ const PORTFOLIO_DATA = {
     location: "Nuzvid, Andhra Pradesh, India",
     resumeUrl: "assets/resume.pdf",
     github: "https://github.com/vasu-rguktn",
-    linkedin: "https://www.linkedin.com/",
-    instagram: "https://www.instagram.com/",
+    linkedin: "https://www.linkedin.com/in/vasu-neninthe/",
+    instagram: "https://www.instagram.com/vasu_neninthe/",
     hackerrank: "https://www.hackerrank.com/profile/Vasu9491"
   },
 
