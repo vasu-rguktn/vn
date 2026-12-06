@@ -1,4 +1,4 @@
-# Vasu neninthe — Srinivasu Challapalli
+# vasu neninthe — Srinivasu Challapalli
 
 A sleek, lightweight, space-themed static portfolio built with **React 18 + HTM**, **Bootstrap 5.3**, and a custom 60fps starfield canvas.
 

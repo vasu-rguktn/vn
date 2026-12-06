@@ -4,7 +4,7 @@
 
 const PORTFOLIO_DATA = {
   identity: {
-    penName: "Vasu neninthe",
+    penName: "vasu neninthe",
     fullName: "SRINIVASU CHALLAPALLI",
     brand: "VasTLabs",
     location: "Nuzvid, Andhra Pradesh, India",
@@ -176,9 +176,10 @@ const PORTFOLIO_DATA = {
   ],
 
   scripts: [
-    { genre: "Sci-Fi Drama", title: "Signal from Sector 9" },
-    { genre: "Tech Thriller", title: "The Last Commit" },
-    { genre: "Coming of Age", title: "Frames of Nuzvid" }
+    { genre: "Romantic Drama", title: "Rukhmika Vasanth la 50th Break Up" },
+    { genre: "Mythological Fiction", title: "Seetha Kalisenu Krishnanu" },
+    { genre: "Epic Reimagined", title: "Valmiki Raayani Ramayanam" },
+    { genre: "Rom-Com", title: "Traffic lo Pelli Chupulu" }
   ]
 };
 
@@ -460,9 +461,9 @@ function initStarfield() {
                 <div className="row align-items-center g-4">
                   <div className="col-lg-7">
                     <div className="section-eyebrow">About</div>
-                    <h2 className="section-title mb-3">Code, Teaching &amp; Cinema.</h2>
+                    <h2 className="section-title mb-3">Code, Teaching & Cinema.</h2>
                     <p className="mb-0" style=${{ color: "var(--text-soft)", maxWidth: "56ch" }}>
-                      Assistant Professor &amp; Associate TPO at AP IIIT – RGUKT Nuzvid, building software under <strong>VasTLabs</strong> and crafting screenplays as <strong>neninthe</strong>.
+                      Assistant Professor & Associate TPO at AP IIIT – RGUKT Nuzvid, building software under <strong>VasTLabs</strong> and crafting screenplays as <strong>neninthe</strong>.
                     </p>
                   </div>
                   <div className="col-lg-5 d-flex flex-wrap gap-2 justify-content-lg-end">
@@ -481,7 +482,7 @@ function initStarfield() {
             <div className="container">
               <div className="reveal">
                 <div className="section-eyebrow">Experience</div>
-                <h2 className="section-title">Career &amp; Roles</h2>
+                <h2 className="section-title">Career & Roles</h2>
               </div>
 
               <div className="role-timeline">
@@ -501,7 +502,7 @@ function initStarfield() {
             <div className="container">
               <div className="reveal">
                 <div className="section-eyebrow">Toolkit</div>
-                <h2 className="section-title mb-3">Skills &amp; Stack</h2>
+                <h2 className="section-title mb-3">Skills & Stack</h2>
               </div>
 
               <div className="d-flex flex-wrap gap-2 mb-4 reveal" role="tablist" aria-label="Filter skills">
@@ -549,7 +550,7 @@ function initStarfield() {
             <div className="container">
               <div className="reveal">
                 <div className="section-eyebrow">Selected Work</div>
-                <h2 className="section-title">Projects &amp; Impact</h2>
+                <h2 className="section-title">Projects & Impact</h2>
               </div>
 
               <div className="row row-cols-2 row-cols-md-4 g-3 mb-4 reveal">
@@ -597,7 +598,7 @@ function initStarfield() {
 
               <div className="row g-3 reveal">
                 ${PORTFOLIO_DATA.scripts.map((s) => html`
-                  <div className="col-md-4" key=${s.title}>
+                  <div className="col-sm-6 col-lg-3" key=${s.title}>
                     <article className="glass-card h-100">
                       <span className="project-tag">${s.genre}</span>
                       <h3 className="project-name mb-0">${s.title}</h3>

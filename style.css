@@ -158,6 +158,7 @@ a {
   font-size: 1.75rem;
   font-weight: 700;
   line-height: 1;
+  text-transform: lowercase;
   background: linear-gradient(95deg, #ffffff 15%, var(--gold) 65%, var(--cyan) 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -265,6 +266,7 @@ a {
   font-size: clamp(3.9rem, 11vw, 7.6rem);
   font-weight: 700;
   line-height: 0.98;
+  text-transform: lowercase;
   margin: 0.85rem 0 0.45rem;
   background: linear-gradient(110deg, #ffffff 10%, #fde68a 42%, #38bdf8 78%, #a855f7 100%);
   background-size: 200% auto;
