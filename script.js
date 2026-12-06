@@ -176,10 +176,26 @@ const PORTFOLIO_DATA = {
   ],
 
   scripts: [
-    { genre: "Romantic Drama", title: "Rukhmika Vasanth la 50th Break Up" },
-    { genre: "Mythological Fiction", title: "Seetha Kalisenu Krishnanu" },
-    { genre: "Epic Reimagined", title: "Valmiki Raayani Ramayanam" },
-    { genre: "Rom-Com", title: "Traffic lo Pelli Chupulu" }
+    {
+      genre: "Modern Romance · Drama",
+      title: "RUKHMIKA VASANTH LA 50TH BREAK UP",
+      theme: "A bittersweet loop of modern love, second chances, and growing up."
+    },
+    {
+      genre: "Love Story · Village & Startup",
+      title: "SEETHA KALISENU KRISHNANU",
+      theme: "A tender romance woven through handloom sarees, village roots, and a startup dream."
+    },
+    {
+      genre: "Youthful Drama · Father & Son",
+      title: "VALMIKI RAAYANI RAMAYANAM",
+      theme: "A coming-of-age bond between a restless teenager and his father."
+    },
+    {
+      genre: "Urban Rom-Com",
+      title: "TRAFFIC LO PELLI CHUPULU",
+      theme: "An unexpected matchmaking spark caught in the chaos of city gridlock."
+    }
   ]
 };
 
@@ -599,9 +615,12 @@ function initStarfield() {
               <div className="row g-3 reveal">
                 ${PORTFOLIO_DATA.scripts.map((s) => html`
                   <div className="col-sm-6 col-lg-3" key=${s.title}>
-                    <article className="glass-card h-100">
-                      <span className="project-tag">${s.genre}</span>
-                      <h3 className="project-name mb-0">${s.title}</h3>
+                    <article className="glass-card h-100 d-flex flex-column justify-content-between">
+                      <div>
+                        <span className="project-tag">${s.genre}</span>
+                        <h3 className="script-title-courier">${s.title}</h3>
+                      </div>
+                      <p className="small mb-0" style=${{ color: "var(--text-soft)" }}>${s.theme}</p>
                     </article>
                   </div>
                 `)}
